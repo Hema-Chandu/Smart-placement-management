@@ -1,29 +1,52 @@
 # Smart Placement Management System
 
 ## About
-A web-based application that helps colleges manage student placements, company details, placement drives, and student applications.
+A web-based application designed to simplify college placement activities by connecting students, companies, and administrators.
 
 ## Technologies Used
-- **Frontend:** React.js, HTML, CSS, JavaScript
-- **Backend:** Java, Spring Boot, Spring Data JPA
-- **Database:** PostgreSQL
-- **Tools:** IntelliJ IDEA, VS Code, Postman, GitHub
+
+**Frontend**
+- React.js
+- HTML, CSS, JavaScript
+- Bootstrap
+- Axios
+
+**Backend**
+- Java
+- Spring Boot
+- Spring Data JPA
+- Hibernate
+
+**Database & Tools**
+- PostgreSQL
+- Postman
+- IntelliJ IDEA
+- VS Code
+- Git and GitHub
+
+## Frontend Modules
+- Student registration and login
+- Student dashboard
+- Company and placement drive display
+- Job application submission
+- Application status tracking
+- Admin dashboard
 
 ## Backend Modules
-- **Controller:** Handles API requests.
-- **Service:** Contains business logic.
-- **Repository:** Handles database operations.
-- **Entity:** Represents database tables.
-- **DTO:** Transfers data between layers.
-- **Security:** Handles authentication-related features.
+- Controller – Handles API requests.
+- Service – Contains business logic.
+- Repository – Handles database operations.
+- Entity – Represents database tables.
+- DTO – Transfers data.
+- Security – Handles authentication-related features.
 
 ## Main Features
-- Student registration and login
+- Student and admin management
 - Company and placement drive management
 - Student applications
-- Application status tracking
 - Eligibility validation
-- PostgreSQL database integration
+- Application status updates
+- Database integration
 
 ## Objective
-To make the placement process easier, faster, and more organized for students and college administrators.
+To make the college placement process easier, faster, and more organized.
