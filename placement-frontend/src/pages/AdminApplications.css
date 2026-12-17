@@ -1,0 +1,280 @@
+
+.admin-applications-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f4f7fc;
+}
+
+.admin-applications-main {
+  flex: 1;
+  min-width: 0;
+  padding: 40px;
+  color: #183b78;
+}
+
+/* Header */
+
+.admin-applications-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 35px;
+}
+
+.admin-applications-header h1 {
+  font-size: 32px;
+  margin: 0 0 10px;
+}
+
+.admin-applications-header p {
+  color: #71829c;
+  font-size: 17px;
+  margin: 0;
+}
+
+/* Application count */
+
+.admin-applications-count {
+  background: white;
+  padding: 18px 25px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  box-shadow: 0 5px 20px rgba(20, 50, 90, 0.06);
+  flex-wrap: wrap;
+}
+
+.admin-applications-count strong {
+  font-size: 28px;
+  color: #183b78;
+}
+
+.admin-applications-count span {
+  font-size: 15px;
+}
+
+.admin-applications-count small {
+  color: #71829c;
+  font-size: 13px;
+}
+
+/* Panels */
+
+.admin-applications-panel {
+  background: white;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 5px 20px rgba(20, 50, 90, 0.06);
+  margin-bottom: 25px;
+}
+
+.admin-applications-panel h2 {
+  margin: 0 0 25px;
+  font-size: 24px;
+  color: #183b78;
+}
+
+/* Filters */
+
+.application-filters {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(180px, 1fr)) auto;
+  align-items: end;
+  gap: 20px;
+}
+
+.application-filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+}
+
+.application-filter-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #344b6b;
+}
+
+.application-filter-group select {
+  width: 100%;
+  min-width: 0;
+  padding: 12px 14px;
+  border: 1px solid #d6dfed;
+  border-radius: 8px;
+  background: #fff;
+  color: #183b78;
+  font-size: 14px;
+  outline: none;
+  cursor: pointer;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.application-filter-group select:focus {
+  border-color: #3564a5;
+  box-shadow: 0 0 0 3px rgba(53, 100, 165, 0.12);
+}
+
+.application-filter-group select:disabled {
+  background: #f1f3f6;
+  cursor: not-allowed;
+}
+
+/* Clear filters button */
+
+.clear-application-filters {
+  padding: 12px 20px;
+  background: #183b78;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+  white-space: nowrap;
+}
+
+.clear-application-filters:hover {
+  background: #28549a;
+  transform: translateY(-1px);
+}
+
+/* Applications table */
+
+.admin-applications-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.admin-applications-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 850px;
+}
+
+.admin-applications-table th {
+  background: #f1f5fb;
+  color: #183b78;
+  text-align: left;
+  padding: 17px 14px;
+  font-size: 15px;
+  white-space: nowrap;
+}
+
+.admin-applications-table td {
+  padding: 18px 14px;
+  border-bottom: 1px solid #e5eaf2;
+  color: #344b6b;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.admin-applications-table tbody tr:hover {
+  background: #f8faff;
+}
+
+.admin-applications-table select {
+  min-width: 135px;
+  padding: 10px;
+  border: 1px solid #d6dfed;
+  border-radius: 7px;
+  color: #183b78;
+  background: white;
+  cursor: pointer;
+  outline: none;
+}
+
+.admin-applications-table select:focus {
+  border-color: #3564a5;
+}
+
+.admin-applications-table select:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
+/* Status badges */
+
+.admin-application-status {
+  display: inline-block;
+  padding: 7px 11px;
+  border-radius: 20px;
+  background: #e8efff;
+  color: #2457a7;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.admin-application-status.shortlisted {
+  background: #e5f5ec;
+  color: #207747;
+}
+
+.admin-application-status.interview {
+  background: #fff2d9;
+  color: #946000;
+}
+
+.admin-application-status.selected {
+  background: #dff5e8;
+  color: #176b3a;
+}
+
+.admin-application-status.rejected {
+  background: #fde8e8;
+  color: #b42323;
+}
+
+/* Success and error messages */
+
+.admin-applications-success,
+.admin-applications-error {
+  padding: 15px 18px;
+  border-radius: 9px;
+  margin-bottom: 20px;
+}
+
+.admin-applications-success {
+  background: #e5f5ec;
+  color: #207747;
+}
+
+.admin-applications-error {
+  background: #fde8e8;
+  color: #b42323;
+}
+
+/* Responsive design */
+
+@media (max-width: 1100px) {
+  .application-filters {
+    grid-template-columns: repeat(2, minmax(180px, 1fr));
+  }
+
+  .clear-application-filters {
+    width: fit-content;
+  }
+}
+
+@media (max-width: 768px) {
+  .admin-applications-main {
+    padding: 22px;
+  }
+
+  .admin-applications-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .application-filters {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-applications-panel {
+    padding: 20px;
+  }
+}

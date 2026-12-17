@@ -1,0 +1,20 @@
+# React
+placement-frontend/node_modules/
+placement-frontend/dist/
+
+# Spring Boot
+placement-backend/target/
+placement-backend/${project.build.directory}/
+placement-backend/uploads/
+
+# IDE
+.idea/
+*.iml
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log

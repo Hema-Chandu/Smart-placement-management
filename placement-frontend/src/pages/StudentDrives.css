@@ -1,0 +1,427 @@
+
+/* Main Layout */
+
+.student-drives-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f4f6fb;
+}
+
+.student-drives-main {
+  flex: 1;
+  min-width: 0;
+  padding: 28px 32px;
+  box-sizing: border-box;
+}
+
+/* Page Header */
+
+.student-drives-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.student-drives-header h1 {
+  color: #193d70;
+  font-size: 25px;
+  margin: 0 0 7px;
+  font-weight: 700;
+}
+
+.student-drives-header p {
+  color: #718096;
+  font-size: 14px;
+  margin: 0;
+}
+
+.student-drives-count {
+  background: white;
+  min-width: 105px;
+  padding: 11px 17px;
+  border-radius: 9px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  border: 1px solid #edf0f5;
+}
+
+.student-drives-count span {
+  color: #718096;
+  font-size: 12px;
+}
+
+.student-drives-count strong {
+  color: #193d70;
+  font-size: 23px;
+}
+
+/* Search and Filters */
+
+.student-drive-filters {
+  background: #ffffff;
+  padding: 20px;
+  border: 1px solid #edf0f5;
+  border-radius: 11px;
+  margin-bottom: 24px;
+}
+
+.student-drive-search {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 17px;
+}
+
+.student-drive-search label,
+.student-drive-filter-group label {
+  color: #364152;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.student-drive-search input,
+.student-drive-filter-group select {
+  width: 100%;
+  height: 42px;
+  padding: 0 12px;
+  border: 1px solid #dce1e9;
+  border-radius: 7px;
+  background: #ffffff;
+  color: #263449;
+  font-size: 13px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.student-drive-search input:focus,
+.student-drive-filter-group select:focus {
+  border-color: #405da8;
+  box-shadow: 0 0 0 3px rgba(64, 93, 168, 0.1);
+}
+
+.student-drive-filter-group {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) auto;
+  align-items: end;
+  gap: 15px;
+}
+
+.student-drive-filter-group > div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.clear-drive-filters {
+  height: 42px;
+  padding: 0 17px;
+  border: 1px solid #d8dfeb;
+  border-radius: 7px;
+  background: #ffffff;
+  color: #263f7a;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.clear-drive-filters:hover {
+  background: #f1f5fc;
+}
+
+.drive-filter-count {
+  color: #718096;
+  font-size: 12px;
+  margin: 15px 0 0;
+}
+
+.drive-filter-count strong {
+  color: #193d70;
+}
+
+/* Placement Drive Grid */
+
+.student-drive-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  align-items: start;
+}
+
+/* Placement Drive Card */
+
+.student-drive-card {
+  background: #ffffff;
+  padding: 21px;
+  border-radius: 11px;
+  border: 1px solid #edf0f5;
+  min-width: 0;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.student-drive-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 7px 20px rgba(25, 61, 112, 0.08);
+}
+
+/* Company Header */
+
+.student-drive-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.student-company-icon {
+  width: 42px;
+  height: 42px;
+  background: #eef3fc;
+  color: #2457a6;
+  border-radius: 9px;
+  display: grid;
+  place-items: center;
+}
+
+.student-drive-status {
+  background: #e5f5eb;
+  color: #267443;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: 20px;
+}
+
+/* Company and Role */
+
+.student-drive-company-info h2 {
+  color: #193d70;
+  font-size: 20px;
+  margin: 0 0 5px;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+
+.student-drive-industry {
+  color: #718096;
+  font-size: 12px;
+}
+
+.student-drive-role {
+  color: #56657a;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 13px 0 15px;
+}
+
+/* Package */
+
+.student-drive-package {
+  background: #f1f5fc;
+  padding: 12px 14px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  gap: 10px;
+}
+
+.student-drive-package span {
+  color: #718096;
+  font-size: 13px;
+}
+
+.student-drive-package strong {
+  color: #193d70;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* Drive Details */
+
+.student-drive-details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 16px;
+}
+
+.student-drive-details div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.student-drive-details span {
+  color: #718096;
+  font-size: 12px;
+}
+
+.student-drive-details strong {
+  color: #263449;
+  font-size: 13px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.student-drive-details .drive-deadline {
+  grid-column: 1 / -1;
+}
+
+/* Job Description */
+
+.student-drive-description {
+  border-top: 1px solid #edf0f5;
+  margin-top: 16px;
+  padding-top: 12px;
+}
+
+.student-drive-description h4 {
+  color: #193d70;
+  font-size: 15px;
+  margin: 0 0 6px;
+  font-weight: 600;
+}
+
+.student-drive-description p {
+  color: #718096;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Apply Button */
+
+.student-drive-apply-btn {
+  width: 100%;
+  margin-top: 16px;
+  padding: 11px;
+  background: #193d70;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.student-drive-apply-btn:hover:not(:disabled) {
+  background: #2457a6;
+}
+
+.student-drive-apply-btn:disabled {
+  background: #718096;
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* Application Messages */
+
+.application-success {
+  margin-top: 10px;
+  padding: 10px;
+  color: #167443;
+  background: #e8f7ee;
+  border-radius: 7px;
+  font-size: 13px;
+}
+
+.application-error {
+  margin-top: 10px;
+  padding: 10px;
+  color: #b42318;
+  background: #fff0ef;
+  border-radius: 7px;
+  font-size: 13px;
+}
+
+/* Loading, Error and Empty States */
+
+.student-drives-message,
+.student-drives-error,
+.student-drives-empty {
+  background: #ffffff;
+  padding: 30px;
+  border: 1px solid #edf0f5;
+  border-radius: 10px;
+  text-align: center;
+  color: #526078;
+}
+
+.student-drives-error {
+  color: #b42323;
+}
+
+.student-drives-empty h2 {
+  color: #193d70;
+  font-size: 20px;
+  margin-top: 0;
+}
+
+.student-drives-empty p {
+  color: #718096;
+  font-size: 14px;
+}
+
+.empty-clear-btn {
+  margin-top: 12px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 1100px) {
+  .student-drives-main {
+    padding: 24px;
+  }
+
+  .student-drive-grid {
+    gap: 16px;
+  }
+
+  .student-drive-card {
+    padding: 18px;
+  }
+}
+
+@media (max-width: 850px) {
+  .student-drive-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 650px) {
+  .student-drives-layout {
+    flex-direction: column;
+  }
+
+  .student-drives-main {
+    padding: 18px;
+  }
+
+  .student-drives-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .student-drive-filter-group {
+    grid-template-columns: 1fr;
+  }
+
+  .student-drive-details {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 380px) {
+  .student-drive-details {
+    grid-template-columns: 1fr;
+  }
+}
